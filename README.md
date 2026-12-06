@@ -1,4 +1,6 @@
-# Vinit Kumar
+<div align="center">
+  <img src="./Vinit%20Kumar%20Tech%20Portfolio%20Banner.png" alt="Vinit Kumar — Full-Stack Developer / AI &amp; ML" width="100%" />
+</div>
 
 **Computer Science Undergraduate · Full-Stack Development · AI & Data Systems**
 
