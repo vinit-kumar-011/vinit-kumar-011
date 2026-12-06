@@ -71,6 +71,10 @@ mindset:     Build software for real-world challenges.
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinit-kumar-011&amp;bg_color=0D1117&amp;color=58A6FF&amp;line=1F6FEB&amp;point=79C0FF&amp;area=true&amp;hide_border=false" alt="GitHub contribution activity graph" />
 </div>
 
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/vinit-kumar-011/vinit-kumar-011/output/snake.svg" alt="Animated contribution snake" />
+</div>
+
 <p align="center"><sub>Activity graphics use third-party services and may be cached. Language statistics reflect repository composition, not proficiency. <a href="https://github.com/vinit-kumar-011">View native GitHub activity</a>.</sub></p>
 
 ---
