@@ -1,27 +1,65 @@
-<div align="center">
-  <img src="./Vinit%20Kumar%20Tech%20Portfolio%20Banner.png" alt="Vinit Kumar — Full-Stack Developer / AI &amp; ML" width="100%" />
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;pause=1100&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Full-Stack+Development;Building+data-driven+applications;Exploring+Machine+Learning+%26+Agentic+AI;Engineering+for+real-world+challenges" alt="Full-stack development, data-driven applications, machine learning and agentic AI" width="90%" />
-
-  <a href="https://github.com/vinit-kumar-011"><img src="https://img.shields.io/badge/GitHub-1F6FEB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:kenastro@gmail.com"><img src="https://img.shields.io/badge/Email-1F6FEB?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=vinit-kumar-011&amp;style=for-the-badge&amp;color=1F6FEB&amp;label=PROFILE+VIEWS" alt="Profile view counter" />
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&amp;height=260&amp;color=0:020617,45:0D1117,100:1F6FEB&amp;text=VINIT%20KUMAR&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;desc=Full-Stack%20Developer%20%E2%80%A2%20AI%2FML%20Explorer%20%E2%80%A2%20System%20Builder&amp;descColor=8B949E&amp;descSize=17&amp;descAlignY=58&amp;animation=fadeIn" width="100%" alt="Vinit Kumar — Full-stack developer, AI/ML explorer, system builder" />
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=2200&amp;pause=600&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=I+build+full-stack+systems+that+solve+real+problems.;Currently+learning+Machine+Learning+%26+Agentic+AI.;I+like+offline-first+apps%2C+data+pipelines%2C+and+clean+APIs.;Turning+ideas+into+working+software." alt="Animated developer introduction" />
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vinit-kumar-011&amp;style=for-the-badge&amp;color=1F6FEB&amp;label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/vinit-kumar-011?style=for-the-badge&amp;color=1F6FEB&amp;labelColor=0D1117&amp;logo=github" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/vinit-kumar-011?style=for-the-badge&amp;color=1F6FEB&amp;labelColor=0D1117&amp;logo=github" alt="GitHub stars" />
+</p>
+<p align="center">
+  <a href="mailto:kenastro@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=58A6FF" alt="Email" /></a>
+  <a href="https://github.com/vinit-kumar-011"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=58A6FF" alt="GitHub" /></a>
+</p>
 
 ---
 
-## 01 / About me
+## SYSTEM BOOT
 
 ```yaml
-name:        Vinit Kumar
-education:   B.Tech Computer Science · Second year
-focus:       Full-stack engineering · Data-driven applications
-exploring:   Machine learning · Agentic AI · Automation
-foundation:  Data structures · Algorithms · System design
-mindset:     Build software for real-world challenges.
+developer:
+  name: Vinit Kumar
+  role: Full-Stack Developer
+  education: B.Tech Computer Science, 2nd year
+  current_vector: AI / ML Engineering
+  learning_now:
+    - Machine Learning
+    - Agentic AI
+    - Full-stack system design
+    - Data structures and algorithms
+  build_style:
+    - Practical
+    - Reliable
+    - Data-aware
+    - Real-world problem first
 ```
 
-## 02 / Featured projects
+## LIVE DASHBOARD
+
+<div align="center">
+  <img width="32%" src="https://github-readme-stats.vercel.app/api?username=vinit-kumar-011&amp;show_icons=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;border_color=30363D" alt="GitHub statistics" />
+  <img width="32%" src="https://streak-stats.demolab.com?user=vinit-kumar-011&amp;theme=github-dark-blue&amp;border=30363D&amp;background=0D1117" alt="GitHub contribution streak" />
+  <img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinit-kumar-011&amp;layout=compact&amp;langs_count=8&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;border_color=30363D" alt="Most used repository languages" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinit-kumar-011&amp;bg_color=0D1117&amp;color=58A6FF&amp;line=1F6FEB&amp;point=79C0FF&amp;area=true&amp;hide_border=false" alt="GitHub contribution activity graph" />
+</div>
+
+## TECH ARSENAL
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,cpp,js,react,html,css,fastapi,flask,mysql,postgres,supabase,git,github,vscode&amp;theme=dark&amp;perline=7" alt="Technology icons" /></p>
+
+<table>
+<tr><td width="24%"><strong>Languages</strong></td><td><img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=58A6FF" alt="Python" /> <img src="https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=58A6FF" alt="C++" /> <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&amp;logo=javascript&amp;logoColor=58A6FF" alt="JavaScript" /></td></tr>
+<tr><td width="24%"><strong>Frontend</strong></td><td><img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&amp;logo=react&amp;logoColor=58A6FF" alt="React" /> <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&amp;logo=html5&amp;logoColor=58A6FF" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&amp;logo=css3&amp;logoColor=58A6FF" alt="CSS3" /></td></tr>
+<tr><td width="24%"><strong>Backend &amp; data</strong></td><td><img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&amp;logo=flask&amp;logoColor=58A6FF" alt="Flask" /> <img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&amp;logo=fastapi&amp;logoColor=58A6FF" alt="FastAPI" /> <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&amp;logo=mysql&amp;logoColor=58A6FF" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&amp;logo=postgresql&amp;logoColor=58A6FF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&amp;logo=supabase&amp;logoColor=58A6FF" alt="Supabase" /></td></tr>
+<tr><td width="24%"><strong>Developer tools</strong></td><td><img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=58A6FF" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=58A6FF" alt="GitHub" /> <img src="https://img.shields.io/badge/VS%20Code-0D1117?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=58A6FF" alt="VS Code" /> <img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&amp;logo=postman&amp;logoColor=58A6FF" alt="Postman" /></td></tr>
+</table>
+
+## FEATURED MISSIONS
 
 <table>
 <tr>
@@ -42,41 +80,64 @@ mindset:     Build software for real-world challenges.
 </tr>
 </table>
 
-## 03 / Technology stack
+## INTERACTIVE ZONES
 
-<table>
-<tr><td width="24%"><strong>Languages</strong></td><td><img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=58A6FF" alt="Python" /> <img src="https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=58A6FF" alt="C++" /> <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&amp;logo=javascript&amp;logoColor=58A6FF" alt="JavaScript" /></td></tr>
-<tr><td width="24%"><strong>Frontend</strong></td><td><img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&amp;logo=react&amp;logoColor=58A6FF" alt="React" /> <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&amp;logo=html5&amp;logoColor=58A6FF" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&amp;logo=css3&amp;logoColor=58A6FF" alt="CSS3" /></td></tr>
-<tr><td width="24%"><strong>Backend &amp; data</strong></td><td><img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&amp;logo=flask&amp;logoColor=58A6FF" alt="Flask" /> <img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&amp;logo=fastapi&amp;logoColor=58A6FF" alt="FastAPI" /> <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&amp;logo=mysql&amp;logoColor=58A6FF" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&amp;logo=postgresql&amp;logoColor=58A6FF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&amp;logo=supabase&amp;logoColor=58A6FF" alt="Supabase" /></td></tr>
-<tr><td width="24%"><strong>Developer tools</strong></td><td><img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=58A6FF" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=58A6FF" alt="GitHub" /> <img src="https://img.shields.io/badge/VS%20Code-0D1117?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=58A6FF" alt="VS Code" /> <img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&amp;logo=postman&amp;logoColor=58A6FF" alt="Postman" /></td></tr>
-</table>
+<details open>
+<summary><b>Mission 01: Full-stack systems</b></summary>
 
-## 04 / GitHub analytics
+I build applications from database schema to API layer to user-facing interface, with an interest in backend-heavy systems where reliability and structure matter.
+
+`Database → API → Interface → Users`
+
+</details>
+
+<details>
+<summary><b>Mission 02: AI / ML direction</b></summary>
+
+Currently strengthening Python for data workflows, ML fundamentals, agentic AI concepts, data pipelines and automation-first product thinking.
+
+`Clean data → Useful model → Product integration`
+
+</details>
+
+<details>
+<summary><b>Mission 03: Engineering mindset</b></summary>
+
+I prefer projects with real constraints: weak networks, messy data, operational risk and practical user needs.
+
+`Constraint → Architecture → Better product`
+
+</details>
+
+## TROPHY SIGNAL
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=vinit-kumar-011&amp;show_icons=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;border_color=30363D" alt="GitHub statistics" />
-  <img width="48%" src="https://streak-stats.demolab.com?user=vinit-kumar-011&amp;theme=github-dark-blue&amp;border=30363D&amp;background=0D1117" alt="GitHub contribution streak" />
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinit-kumar-011&amp;layout=compact&amp;langs_count=8&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;border_color=30363D" alt="Most used repository languages" />
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=vinit-kumar-011&amp;theme=algolia&amp;no-frame=true&amp;no-bg=true&amp;column=6&amp;margin-w=8&amp;margin-h=8" alt="GitHub profile trophies" />
 </div>
 
-## 05 / Achievements
+## CONTRIBUTION ANIMATION
 
-<div align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=vinit-kumar-011&amp;theme=darkhub&amp;no-frame=true&amp;no-bg=true&amp;column=6&amp;margin-w=8&amp;margin-h=8" alt="GitHub profile trophies" />
-</div>
+<p align="center"><img width="96%" src="https://raw.githubusercontent.com/vinit-kumar-011/vinit-kumar-011/output/snake.svg" alt="Snake contribution animation" /></p>
 
-## 06 / Contribution activity
+## CURRENT QUESTS
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinit-kumar-011&amp;bg_color=0D1117&amp;color=58A6FF&amp;line=1F6FEB&amp;point=79C0FF&amp;area=true&amp;hide_border=false" alt="GitHub contribution activity graph" />
-</div>
+```mermaid
+flowchart LR
+    A[Full-stack foundations] --> B[Backend systems]
+    B --> C[Data pipelines]
+    C --> D[Machine Learning]
+    D --> E[Agentic AI]
+    E --> F[AI-powered products]
+    classDef stage fill:#0D1117,stroke:#58A6FF,color:#FFFFFF
+    class A,B,C,D,E,F stage
+```
 
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/vinit-kumar-011/vinit-kumar-011/output/snake.svg" alt="Animated contribution snake" />
-</div>
+## ACTIVITY FEED
 
-<p align="center"><sub>Activity graphics use third-party services and may be cached. Language statistics reflect repository composition, not proficiency. <a href="https://github.com/vinit-kumar-011">View native GitHub activity</a>.</sub></p>
+<!--START_SECTION:activity-->
+[View recent public GitHub activity](https://github.com/vinit-kumar-011?tab=overview)
+<!--END_SECTION:activity-->
 
----
+<p align="center"><sub>Dynamic graphics rely on external services and may be cached. Language statistics reflect repository composition, not proficiency.</sub></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1F6FEB,100:0D1117&amp;height=110&amp;section=footer&amp;text=Building%20software%20for%20the%20real%20world&amp;fontSize=17&amp;fontColor=ffffff&amp;fontAlignY=70" alt="Building software for the real world" />
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;height=140&amp;color=0:1F6FEB,100:020617&amp;section=footer&amp;text=BUILDING%20SOFTWARE%20FOR%20THE%20REAL%20WORLD&amp;fontColor=FFFFFF&amp;fontSize=18&amp;fontAlignY=72&amp;animation=twinkling" width="100%" alt="Building software for the real world" /></p>
