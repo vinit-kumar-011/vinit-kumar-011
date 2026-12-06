@@ -1,18 +1,45 @@
-### Hi There 👋
+# Vinit Kumar
 
-Myself Vinit Kumar 🤓. 
-I am a Second-year Computer Science student and I am looking forward to a great programming journey.
+**Computer Science Undergraduate · Full-Stack Development · AI & Data Systems**
 
-🌱 Currently learning: Python, React.js, Full-stack development, Agentic AI
+I am a second-year B.Tech CSE student interested in building software for real-world operational challenges. My current focus is full-stack engineering, data-driven applications and reliable systems.
 
-👀 My interests are: Web development, AI & ML engineering, Automating Stuff, C++, Python and Git
+---
 
-⚙️ Tools that am learning to use: Github, n8n, Deployment services
+## Selected projects
 
-🔥 Goals: Building amazing projects and Learning a lot about technology and programming
+### [PolarLog](https://github.com/vinit-kumar-011/PolarLog)
+*Polar expedition logistics and asset management*
 
-😄 Pronouns: He/ Him
-⚡ Fun fact: I love to dive deep into things that challenge me 
+A collaborative application for managing cargo, inventory, personnel and shipments, with an offline synchronization mechanism and an AI assistant.
 
+`Python` · `Flask` · `MySQL` · `JavaScript`
 
-📫 How to reach me: kenastro@gmail.com
+[Source code](https://github.com/vinit-kumar-011/PolarLog) · [API documentation](https://github.com/vinit-kumar-011/PolarLog/blob/main/docs/API.md)
+
+### [SHRAMIK](https://github.com/vinit-kumar-011/SHRAMIK)
+*Labour market intelligence and skill shortage early-warning platform*
+
+A work-in-progress platform exploring structured labour market data, occupation taxonomies, analytics and machine learning. The development branch contains the backend foundation, data ingestion scripts, database migrations and automated tests.
+
+`Python` · `FastAPI` · `PostgreSQL` · `Supabase`
+
+[Development branch](https://github.com/vinit-kumar-011/SHRAMIK/tree/develop) · [System architecture](https://github.com/vinit-kumar-011/SHRAMIK/blob/develop/docs/architecture/SHRAMIK_ARCHITECTURE.md)
+
+---
+
+## Technical focus
+
+| Area | Technologies and interests |
+| :--- | :--- |
+| Programming | Python, C++, JavaScript |
+| Web & APIs | HTML, CSS, React, Flask, FastAPI |
+| Data | SQL, MySQL, PostgreSQL, Supabase |
+| Engineering | Git, GitHub, REST APIs, testing, offline-first design |
+| Currently exploring | Machine learning, agentic AI, automation |
+
+## Beyond the code
+
+I am working toward stronger foundations in data structures, algorithms, software architecture and collaborative development.
+
+**Contact:** [Email](mailto:kenastro@gmail.com)
