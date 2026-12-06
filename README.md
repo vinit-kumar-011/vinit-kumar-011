@@ -117,7 +117,7 @@ I prefer projects with real constraints: weak networks, messy data, operational 
 
 ## CONTRIBUTION ANIMATION
 
-<p align="center"><img width="96%" src="https://raw.githubusercontent.com/vinit-kumar-011/vinit-kumar-011/output/snake.svg" alt="Snake contribution animation" /></p>
+<p align="center"><img width="96%" src="https://raw.githubusercontent.com/vinit-kumar-011/vinit-kumar-011/output/snake.svg?v=3a46e194109b" alt="Snake contribution animation" /></p>
 
 ## CURRENT QUESTS
 
