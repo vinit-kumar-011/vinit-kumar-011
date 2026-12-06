@@ -1,0 +1,70 @@
+name: Update GitHub Activity
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update public activity section
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, re, urllib.request
+          req = urllib.request.Request(
+              'https://api.github.com/users/vinit-kumar-011/events/public?per_page=100',
+              headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json'})
+          with urllib.request.urlopen(req, timeout=30) as response:
+              events = json.load(response)
+          labels = {'PushEvent': 'Pushed commits to', 'PullRequestEvent': 'Worked on a pull request in', 'IssuesEvent': 'Worked on an issue in', 'CreateEvent': 'Created a repository or ref in', 'ReleaseEvent': 'Published a release in', 'ForkEvent': 'Forked', 'WatchEvent': 'Starred', 'PullRequestReviewEvent': 'Reviewed a pull request in'}
+          rows = []
+          seen = set()
+          for event in events:
+              repo = event.get('repo', {}).get('name', '')
+              kind = event.get('type', '')
+              if not event.get('public') or repo.lower() == 'vinit-kumar-011/vinit-kumar-011' or kind not in labels or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
+                  continue
+              day = event.get('created_at', '')[:10]
+              if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', day):
+                  continue
+              key = (kind, repo, day)
+              if key in seen:
+                  continue
+              seen.add(key)
+              rows.append(f'- {day} · {labels[kind]} [{repo}](https://github.com/{repo})')
+              if len(rows) == 5:
+                  break
+          if not rows:
+              rows = ['[View recent public GitHub activity](https://github.com/vinit-kumar-011?tab=overview)']
+          p = pathlib.Path('README.md')
+          text = p.read_text(encoding='utf-8')
+          start, end = '<!--START_SECTION:activity-->', '<!--END_SECTION:activity-->'
+          if text.count(start) != 1 or text.count(end) != 1:
+              raise SystemExit('Activity markers missing or duplicated')
+          before, rest = text.split(start, 1)
+          _, after = rest.split(end, 1)
+          p.write_text(before + start + '\n' + '\n'.join(rows) + '\n' + end + after, encoding='utf-8')
+          PY
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'docs: refresh public activity feed'
+          git push
