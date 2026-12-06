@@ -121,16 +121,7 @@ I prefer projects with real constraints: weak networks, messy data, operational 
 
 ## CURRENT QUESTS
 
-```mermaid
-flowchart LR
-    A[Full-stack foundations] --> B[Backend systems]
-    B --> C[Data pipelines]
-    C --> D[Machine Learning]
-    D --> E[Agentic AI]
-    E --> F[AI-powered products]
-    classDef stage fill:#0D1117,stroke:#58A6FF,color:#FFFFFF
-    class A,B,C,D,E,F stage
-```
+<p align="center"><img src="./current-quests.svg" width="100%" alt="Learning roadmap: full-stack foundations → backend systems → data pipelines → machine learning → agentic AI → AI-powered products" /></p>
 
 ## ACTIVITY FEED
 
