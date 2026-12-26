@@ -126,11 +126,11 @@ I prefer projects with real constraints: weak networks, messy data, operational 
 ## ACTIVITY FEED
 
 <!--START_SECTION:activity-->
+- 2026-12-25 · Created a repository or ref in [vinit-kumar-011/autoapply](https://github.com/vinit-kumar-011/autoapply)
+- 2026-12-25 · Created a repository or ref in [vinit-kumar-011/exportlens](https://github.com/vinit-kumar-011/exportlens)
 - 2026-12-25 · Pushed commits to [vinit-kumar-011/exportlens](https://github.com/vinit-kumar-011/exportlens)
 - 2026-12-25 · Worked on a pull request in [vinit-kumar-011/exportlens](https://github.com/vinit-kumar-011/exportlens)
 - 2026-12-24 · Created a repository or ref in [vinit-kumar-011/exportlens](https://github.com/vinit-kumar-011/exportlens)
-- 2026-12-24 · Starred [future-agi/omega](https://github.com/future-agi/omega)
-- 2026-12-24 · Starred [future-agi/future-agi](https://github.com/future-agi/future-agi)
 <!--END_SECTION:activity-->
 
 <p align="center"><sub>Dynamic graphics rely on external services and may be cached. Language statistics reflect repository composition, not proficiency.</sub></p>
